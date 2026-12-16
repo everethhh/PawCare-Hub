@@ -1,0 +1,4 @@
+Options -Indexes
+<FilesMatch "^(database\.sql|README\.md|config\.php|db\.php|bootstrap\.php|\.gitignore)$">
+    Require all denied
+</FilesMatch>
